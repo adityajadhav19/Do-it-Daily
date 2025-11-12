@@ -1,3 +1,7 @@
+## under development
+
+
+
 # Do It Daily – Django Backend
 
 This is the backend for **Do It Daily**, a habit tracking and productivity application.  
